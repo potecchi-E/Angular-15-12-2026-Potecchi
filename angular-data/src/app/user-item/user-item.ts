@@ -1,9 +1,14 @@
 import { Component } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-user-item',
-  styleUrl: './user-item.css',
+  imports: [],
   templateUrl: './user-item.html',
+  styleUrl: './user-item.css',
 })
-export class UserItem {}
+export class UserItem {
+  name: string;          // <-- la proprietà name
+  constructor() {
+    this.name = 'Felipe'; // la imposta nel costruttore
+  }
+}
