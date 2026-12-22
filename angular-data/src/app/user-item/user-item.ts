@@ -7,8 +7,9 @@ import { Component } from '@angular/core';
   styleUrl: './user-item.css',
 })
 export class UserItem {
-  name: string;          // <-- la proprietà name
+  name: string;
+
   constructor() {
-    this.name = 'Felipe'; // la imposta nel costruttore
+    this.name = 'Felipe';
   }
 }
